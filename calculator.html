@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="calculator.js" defer></script>
+    <title>Document</title>
+    <style>
+        button{
+            border: solid rgb(246, 7, 142) 1px;
+            width: 100px;
+            aspect-ratio: 1/1;
+            flex: 1;
+            color: rgb(246, 7, 142);
+            background-color: rgb(232, 200, 218);
+            font-size: 2em;
+            cursor: pointer;
+        }
+
+        div{
+            display: flex;
+            width: 500px;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        #answer{
+            border: solid rgb(246, 7, 142) 2px;
+            color: rgb(246, 7, 142);
+            width: 486.8px; 
+            height: 100px; 
+            margin-bottom: 10px;
+            background-color: rgb(238, 223, 231);
+            font-size: 3em;
+            vertical-align: middle;
+            line-height: 100px;
+            padding-left: 10px;
+            font-family: Arial;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <p id="answer"></p>
+        <div>
+            <button class="number">7</button>
+            <button class="number">8</button>
+            <button class="number">9</button>
+            <button class="operator">+</button>
+        </div>
+
+        <div>
+            <button class="number">4</button>
+            <button class="number">5</button>
+            <button class="number">6</button>
+            <button class="operator">-</button>
+        </div>
+
+        <div>
+            <button class="number">3</button>
+            <button class="number">2</button>
+            <button class="number">1</button>
+            <button class="operator">*</button>
+        </div>
+
+        <div>
+            <button class="number">0</button>
+            <button id="equalsbtn">=</button>
+            <button>clear</button>
+            <button class="operator">/</button>
+        </div>
+
+    </main>
+</body>
+</html>
